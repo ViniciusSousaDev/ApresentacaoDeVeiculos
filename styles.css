@@ -115,12 +115,29 @@ section {
         position: absolute;
         top: 50%;
         height: 200px;
-        width: 90xw;
+        width: 90vw;
         left: 50%;
         transform: translateX(-50%);
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        gap: 15px;
+
+        & .number {
+            font-size: 5em;
+        }
+
+        & .ul{
+            display: flex;
+            gap: 10px;
+                
+            & .li{
+                width: 50px;
+                height: 5px;
+                background-color: gray;
+                }
+            }
+            
+        }
     }
 }
-
-
-}
-
